@@ -1,0 +1,182 @@
+2026-03-26 15:13:42,567 - INFO - Loading Google Drive authentication...
+2026-03-26 15:13:50,304 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 15:13:52,566 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:14:52,880 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:15:24,535 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:15:32,454 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:20:18,070 - INFO - Loading Google Drive authentication...
+2026-03-26 15:20:26,607 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 15:20:28,656 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:21:08,961 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 15:22:05,687 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-26 15:23:25,090 - INFO - Clicking element: Tìm kiếm
+2026-03-26 15:24:01,695 - INFO - Clicking element: Mở tìm kiếm
+2026-03-26 15:25:22,937 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-26 15:25:58,517 - INFO - Clicking element: Chọn SPX Express
+2026-03-26 15:26:35,900 - INFO - Clicking element: Tìm kiếm
+2026-03-26 15:27:25,440 - INFO - Clicking element: Chức năng khác
+2026-03-26 15:28:15,254 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 15:28:18,802 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 15:28:21,251 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-26 15:28:22,460 - INFO - Clicking element: Tìm kiếm
+2026-03-26 15:28:23,725 - INFO - Clicking element: Mở tìm kiếm
+2026-03-26 15:28:24,926 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-26 15:28:26,203 - INFO - Clicking element: Chọn SPX Express
+2026-03-26 15:28:27,416 - INFO - Clicking element: Tìm kiếm
+2026-03-26 15:28:28,646 - INFO - Clicking element: Chức năng khác
+2026-03-26 17:18:06,074 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 17:18:34,241 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 17:18:50,351 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 17:18:53,743 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 17:18:55,937 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-26 17:18:57,144 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:18:58,435 - INFO - Clicking element: Mở tìm kiếm
+2026-03-26 17:18:59,659 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-26 17:19:00,860 - INFO - Clicking element: Chọn SPX Express
+2026-03-26 17:19:02,056 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:19:03,227 - INFO - Clicking element: Chức năng khác
+2026-03-26 17:20:36,457 - INFO - Clicking element: Export excel kiểu 2
+2026-03-26 17:28:07,061 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59.xlsx
+2026-03-26 17:28:16,310 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 17:28:16,717 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 17:28:17,091 - INFO - [FOLDER] Creating new: POS
+2026-03-26 17:28:17,987 - INFO - [FOLDER] Created successfully: POS | ID: 1fcG_CVg9XZhfTxvx81HDHQIJ6iN1OJZR
+2026-03-26 17:28:17,991 - INFO - Uploading file: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59.xlsx
+2026-03-26 17:31:59,495 - INFO - Loading Google Drive authentication...
+2026-03-26 17:32:07,328 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 17:32:19,038 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 17:32:21,386 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 17:32:23,287 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-26 17:32:25,825 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:32:27,045 - INFO - Clicking element: Mở tìm kiếm
+2026-03-26 17:32:28,229 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-26 17:32:29,452 - INFO - Clicking element: Chọn SPX Express
+2026-03-26 17:32:30,676 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:32:31,914 - INFO - Clicking element: Chức năng khác
+2026-03-26 17:32:33,059 - INFO - Clicking element: Export excel kiểu 2
+2026-03-26 17:32:34,251 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59.xlsx
+2026-03-26 17:32:34,957 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 17:32:35,417 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 17:32:35,842 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-26 17:32:36,287 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-26 17:32:36,288 - INFO - Uploading file: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59.xlsx
+2026-03-26 17:32:58,081 - ERROR - [ERROR] Error during upload: [Errno 10054] An existing connection was forcibly closed by the remote host
+2026-03-26 17:34:26,254 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (1).xlsx
+2026-03-26 17:34:26,268 - ERROR - [ERROR] Error creating folder Weup-nvq: [Errno 10054] An existing connection was forcibly closed by the remote host
+2026-03-26 17:34:26,269 - ERROR - [ERROR] Error during upload: [Errno 10054] An existing connection was forcibly closed by the remote host
+2026-03-26 17:37:31,066 - INFO - Loading Google Drive authentication...
+2026-03-26 17:37:31,066 - INFO - Loading Google Drive authentication...
+2026-03-26 17:39:27,901 - INFO - Loading Google Drive authentication...
+2026-03-26 17:39:27,901 - INFO - Loading Google Drive authentication...
+2026-03-26 17:39:27,901 - INFO - Loading Google Drive authentication...
+2026-03-26 17:47:42,810 - INFO - Loading Google Drive authentication...
+2026-03-26 17:47:49,401 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 17:47:51,379 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 17:47:55,463 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 17:47:57,593 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-26 17:47:58,754 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:47:59,992 - INFO - Clicking element: Mở tìm kiếm
+2026-03-26 17:48:01,166 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-26 17:48:02,403 - INFO - Clicking element: Chọn SPX Express
+2026-03-26 17:48:03,604 - INFO - Clicking element: Tìm kiếm
+2026-03-26 17:48:04,763 - INFO - Clicking element: Chức năng khác
+2026-03-26 17:48:05,947 - INFO - Clicking element: Export excel kiểu 2
+2026-03-26 17:48:07,131 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (1).xlsx
+2026-03-26 17:48:07,865 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 17:48:08,316 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 17:48:08,748 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-26 17:48:09,182 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-26 17:48:09,310 - WARNING - [WARN] Attempt 1 to upload file failed: Got an unexpected keyword argument resumable
+2026-03-26 17:48:14,325 - WARNING - [WARN] Attempt 2 to upload file failed: Got an unexpected keyword argument resumable
+2026-03-26 17:48:19,347 - WARNING - [WARN] Attempt 3 to upload file failed: Got an unexpected keyword argument resumable
+2026-03-26 17:48:24,350 - ERROR - [ERROR] Upload failed: ❌ Không thể upload file 'ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (1).xlsx' sau 3 lần
+2026-03-26 17:49:54,490 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-26 17:49:54,944 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 17:49:55,427 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 17:49:55,915 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-26 17:49:56,355 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-26 17:49:59,463 - INFO - [SUCCESS] File uploaded: ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-27 08:15:06,576 - INFO - Loading Google Drive authentication...
+2026-03-27 08:15:06,576 - INFO - Loading Google Drive authentication...
+2026-03-27 08:15:14,884 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 08:15:14,884 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 08:15:17,067 - INFO - Navigating to Shopee seller dashboard...
+2026-03-27 08:15:17,067 - INFO - Navigating to Shopee seller dashboard...
+2026-03-27 08:15:19,214 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:15:19,214 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:15:22,524 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-27 08:15:22,524 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-27 08:15:25,301 - INFO - Clicking element: Tìm kiếm
+2026-03-27 08:15:25,301 - INFO - Clicking element: Tìm kiếm
+2026-03-27 08:15:26,642 - INFO - Clicking element: Mở tìm kiếm
+2026-03-27 08:15:26,642 - INFO - Clicking element: Mở tìm kiếm
+2026-03-27 08:15:27,871 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-27 08:15:27,871 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-27 08:15:29,158 - INFO - Clicking element: Chọn SPX Express
+2026-03-27 08:15:29,158 - INFO - Clicking element: Chọn SPX Express
+2026-03-27 08:15:30,354 - INFO - Clicking element: Tìm kiếm
+2026-03-27 08:15:30,354 - INFO - Clicking element: Tìm kiếm
+2026-03-27 08:15:31,529 - INFO - Clicking element: Chức năng khác
+2026-03-27 08:15:31,529 - INFO - Clicking element: Chức năng khác
+2026-03-27 08:15:32,766 - INFO - Clicking element: Export excel kiểu 2
+2026-03-27 08:15:32,766 - INFO - Clicking element: Export excel kiểu 2
+2026-03-27 08:15:33,964 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-27 08:15:33,964 - INFO - [FILE] Latest file found: C:\Download\ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-27 08:15:35,124 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-27 08:15:35,124 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-27 08:15:35,568 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-27 08:15:35,568 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-27 08:15:36,011 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-27 08:15:36,011 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-27 08:15:36,444 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-27 08:15:36,444 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-27 08:15:39,690 - INFO - [SUCCESS] File uploaded: ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-27 08:15:39,690 - INFO - [SUCCESS] File uploaded: ThuKhoTacNghiepKieu2_24_02_2026_00_00_26_03_2026_23_59 (2).xlsx
+2026-03-27 10:22:26,392 - INFO - Navigating to Shopee seller dashboard...
+2026-03-27 10:22:26,392 - INFO - Navigating to Shopee seller dashboard...
+2026-03-27 10:22:30,195 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:22:30,195 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:22:33,013 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-27 10:22:33,013 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-27 10:22:34,244 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:22:34,244 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:22:35,519 - INFO - Clicking element: Mở tìm kiếm
+2026-03-27 10:22:35,519 - INFO - Clicking element: Mở tìm kiếm
+2026-03-27 10:22:36,682 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-27 10:22:36,682 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-27 10:22:37,900 - INFO - Clicking element: Chọn SPX Express
+2026-03-27 10:22:37,900 - INFO - Clicking element: Chọn SPX Express
+2026-03-27 10:22:39,100 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:22:39,100 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:22:40,273 - INFO - Clicking element: Chức năng khác
+2026-03-27 10:22:40,273 - INFO - Clicking element: Chức năng khác
+2026-03-27 10:22:41,436 - INFO - Clicking element: Export excel kiểu 2
+2026-03-27 10:22:41,436 - INFO - Clicking element: Export excel kiểu 2
+2026-03-27 10:22:42,615 - INFO - [FILE] Latest file found: C:\Download\orders (29).xlsx
+2026-03-27 10:22:42,615 - INFO - [FILE] Latest file found: C:\Download\orders (29).xlsx
+2026-03-27 10:22:49,876 - WARNING - [WARN] Attempt 1 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:22:49,876 - WARNING - [WARN] Attempt 1 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:22:55,205 - WARNING - [WARN] Attempt 2 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:22:55,205 - WARNING - [WARN] Attempt 2 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:23:00,612 - WARNING - [WARN] Attempt 3 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:23:00,612 - WARNING - [WARN] Attempt 3 to get/create folder failed: invalid_grant: Bad Request
+2026-03-27 10:23:05,616 - ERROR - [ERROR] Upload failed: ❌ Không thể tạo/get folder 'Weup-nvq' trên Drive sau 3 lần
+2026-03-27 10:23:05,616 - ERROR - [ERROR] Upload failed: ❌ Không thể tạo/get folder 'Weup-nvq' trên Drive sau 3 lần
+2026-03-27 10:24:02,987 - INFO - Loading Google Drive authentication...
+2026-03-27 10:24:10,124 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 10:24:11,521 - INFO - Navigating to Shopee seller dashboard...
+2026-03-27 10:24:13,863 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:24:17,243 - INFO - Clicking element: Chọn 30 ngày trước
+2026-03-27 10:24:19,493 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:24:20,703 - INFO - Clicking element: Mở tìm kiếm
+2026-03-27 10:24:21,930 - INFO - Clicking element: Chọn đơn vị vận chuyển
+2026-03-27 10:24:23,209 - INFO - Clicking element: Chọn SPX Express
+2026-03-27 10:24:24,385 - INFO - Clicking element: Tìm kiếm
+2026-03-27 10:24:25,697 - INFO - Clicking element: Chức năng khác
+2026-03-27 10:24:26,894 - INFO - Clicking element: Export excel kiểu 2
+2026-03-27 10:24:28,095 - INFO - [FILE] Latest file found: C:\Download\orders (29).xlsx
+2026-03-27 10:24:28,764 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-27 10:24:29,356 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-27 10:24:29,782 - INFO - [FOLDER] Already exists: Sandbox | ID: 1JRqXNC7gPnmeEHBihltBe6kFj1XZqaUM
+2026-03-27 10:24:30,272 - INFO - [FOLDER] Already exists: Sandbox | ID: 1hYqqn4p67bl6zjolzDKSpfU0b2w-wntm
+2026-03-27 10:24:32,774 - INFO - [SUCCESS] File uploaded: orders (29).xlsx

@@ -1,0 +1,265 @@
+2026-03-26 16:44:17,930 - INFO - Loading Google Drive authentication...
+2026-03-26 16:45:00,837 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 16:45:01,944 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:45:06,890 - INFO - Clicking element: Chi tiết shop nhasachazbook
+2026-03-26 16:45:18,160 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:45:21,162 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:45:32,034 - INFO - Loading Google Drive authentication...
+2026-03-26 16:45:38,237 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 16:45:39,039 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:45:43,740 - INFO - Clicking element: Chi tiết shop nhasachazbook
+2026-03-26 16:45:52,975 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:45:55,976 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:46:31,591 - INFO - Loading Google Drive authentication...
+2026-03-26 16:46:38,215 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 16:46:39,240 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:46:43,824 - INFO - Clicking element: Chi tiết shop nhasachazbook
+2026-03-26 16:46:54,804 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:46:57,805 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:47:45,812 - INFO - Loading Google Drive authentication...
+2026-03-26 16:47:53,264 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 16:47:54,105 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:47:58,703 - INFO - Clicking element: Chi tiết shop nhasachazbook
+2026-03-26 16:48:06,254 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:48:09,255 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:48:10,314 - INFO - Clicking element: Tab Tất cả
+2026-03-26 16:48:12,531 - INFO - Clicking element: Xuất
+2026-03-26 16:48:14,257 - INFO - [WAIT] Waiting for Shopee to process export...
+2026-03-26 16:48:14,257 - INFO - Clicking element: Nút X
+2026-03-26 16:48:15,290 - INFO - Clicking element: Lịch sử Xuất Báo cáo
+2026-03-26 16:48:16,321 - INFO - [SUCCESS] Shopee export completed, starting file download...
+2026-03-26 16:48:16,322 - INFO - Downloading orders file...
+2026-03-26 16:48:16,322 - INFO - Clicking element: Tải về
+2026-03-26 16:48:17,387 - INFO - Uploading orders to Google Drive...
+2026-03-26 16:48:17,402 - INFO - [FILE] Latest file found: C:\Download\Order.all.20260216_20260318.xlsx
+2026-03-26 16:48:18,168 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:48:18,610 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:48:19,047 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:48:19,496 - INFO - [FOLDER] Already exists: nhasachazbook | ID: 1ju0IoDWfq1WTPCu8XRSzkWKrDfLmMTnK
+2026-03-26 16:48:19,870 - INFO - [FOLDER] Creating new: 20260216_20260318
+2026-03-26 16:48:20,655 - INFO - [FOLDER] Created successfully: 20260216_20260318 | ID: 1HJakXVc4f_Lfgy-txBRxhSranZUxRoI3
+2026-03-26 16:48:20,656 - INFO - Uploading file: C:\Download\Order.all.20260216_20260318.xlsx
+2026-03-26 16:48:23,305 - INFO - [SUCCESS] File uploaded successfully: orders.xlsx
+2026-03-26 16:48:23,306 - INFO - [SUCCESS] Upload completed for file: orders.xlsx
+2026-03-26 16:48:23,306 - INFO - [SUCCESS] Orders processing completed
+2026-03-26 16:48:23,307 - INFO - ==================================================
+2026-03-26 16:48:23,307 - INFO - Processing Income data...
+2026-03-26 16:48:23,308 - INFO - ==================================================
+2026-03-26 16:48:23,308 - INFO - Clicking element: Tài Chính
+2026-03-26 16:48:24,345 - INFO - Opening finance section: doanh thu
+2026-03-26 16:48:24,345 - INFO - Clicking element: Doanh Thu
+2026-03-26 16:48:27,414 - INFO - Handling password popup...
+2026-03-26 16:48:27,998 - INFO - [SUCCESS] Password entered successfully
+2026-03-26 16:49:00,076 - INFO - [SUCCESS] Finance section UI ready: doanh thu
+2026-03-26 16:49:00,077 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:49:01,192 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:49:02,331 - INFO - [WAIT] Waiting for Shopee to process income export...
+2026-03-26 16:49:02,331 - INFO - Clicking element: Hiển thị danh sách tải
+2026-03-26 16:49:03,462 - INFO - [SUCCESS] Shopee income export completed, starting file download...
+2026-03-26 16:49:03,462 - INFO - Downloading income file...
+2026-03-26 16:49:03,463 - INFO - Clicking element: Tải về
+2026-03-26 16:49:04,497 - INFO - Uploading income to Google Drive...
+2026-03-26 16:49:04,502 - INFO - [FILE] Latest file found: C:\Download\Income.đã phát hành.vn.20260316_20260324 (2).xlsx
+2026-03-26 16:49:04,919 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:49:05,360 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:49:05,800 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:49:06,237 - INFO - [FOLDER] Already exists: nhasachazbook | ID: 1ju0IoDWfq1WTPCu8XRSzkWKrDfLmMTnK
+2026-03-26 16:49:06,681 - INFO - [FOLDER] Already exists: vn | ID: 1lFEEQPdsOPKxFTaL1VgKaGyNdcrppHEn
+2026-03-26 16:49:06,681 - INFO - Uploading file: C:\Download\Income.đã phát hành.vn.20260316_20260324 (2).xlsx
+2026-03-26 16:49:09,173 - INFO - [SUCCESS] File uploaded successfully: incomes.xlsx
+2026-03-26 16:49:09,174 - INFO - [SUCCESS] Upload completed for file: incomes.xlsx
+2026-03-26 16:49:09,174 - INFO - [SUCCESS] Income processing completed
+2026-03-26 16:49:09,174 - INFO - ==================================================
+2026-03-26 16:49:09,175 - INFO - Processing Balance data...
+2026-03-26 16:49:09,175 - INFO - ==================================================
+2026-03-26 16:49:09,176 - INFO - Opening finance section: so du tk
+2026-03-26 16:49:09,176 - INFO - Clicking element: So Du Tk
+2026-03-26 16:49:12,230 - INFO - Handling password popup...
+2026-03-26 16:49:45,403 - INFO - [SUCCESS] Finance section UI ready: so du tk
+2026-03-26 16:49:45,403 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:49:46,510 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:49:47,585 - INFO - [WAIT] Waiting for Shopee to process balance export...
+2026-03-26 16:49:47,586 - INFO - Clicking element: Danh sách tải xuống
+2026-03-26 16:49:48,646 - INFO - [SUCCESS] Shopee balance export completed, starting file download...
+2026-03-26 16:49:48,647 - INFO - Downloading balance file...
+2026-03-26 16:49:48,648 - INFO - Clicking element: Tải về
+2026-03-26 16:49:49,734 - INFO - Uploading balance to Google Drive...
+2026-03-26 16:49:49,741 - INFO - [FILE] Latest file found: C:\Download\my_balance_transaction_report.shopee.20260201_20260210.xlsx
+2026-03-26 16:49:50,189 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:49:50,570 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:49:51,080 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:49:51,548 - INFO - [FOLDER] Already exists: nhasachazbook | ID: 1ju0IoDWfq1WTPCu8XRSzkWKrDfLmMTnK
+2026-03-26 16:49:52,011 - INFO - [FOLDER] Creating new: 20260201_20260210
+2026-03-26 16:49:52,755 - INFO - [FOLDER] Created successfully: 20260201_20260210 | ID: 1zMHv-AH_5NodiTpxsMiStRKiPcewqJT4
+2026-03-26 16:49:52,756 - INFO - Uploading file: C:\Download\my_balance_transaction_report.shopee.20260201_20260210.xlsx
+2026-03-26 16:49:55,442 - INFO - [SUCCESS] File uploaded successfully: balance.xlsx
+2026-03-26 16:49:55,443 - INFO - [SUCCESS] Upload completed for file: balance.xlsx
+2026-03-26 16:49:55,444 - INFO - [SUCCESS] Balance processing completed
+2026-03-26 16:49:55,445 - INFO - ==================================================
+2026-03-26 16:49:55,446 - INFO - All automation tasks completed successfully!
+2026-03-26 16:49:55,447 - INFO - ==================================================
+2026-03-26 16:49:55,447 - INFO - [SUCCESS] Done with shop: nhasachazbook
+2026-03-26 16:49:55,982 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:50:00,250 - INFO - Clicking element: Chi tiết shop weupbook_doanhnhan
+2026-03-26 16:50:07,100 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:50:10,101 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:50:11,159 - INFO - Clicking element: Tab Tất cả
+2026-03-26 16:50:12,798 - INFO - Clicking element: Xuất
+2026-03-26 16:50:14,773 - INFO - [WAIT] Waiting for Shopee to process export...
+2026-03-26 16:50:14,774 - INFO - Clicking element: Nút X
+2026-03-26 16:50:15,839 - INFO - Clicking element: Lịch sử Xuất Báo cáo
+2026-03-26 16:50:16,879 - INFO - [SUCCESS] Shopee export completed, starting file download...
+2026-03-26 16:50:16,880 - INFO - Downloading orders file...
+2026-03-26 16:50:16,881 - INFO - Clicking element: Tải về
+2026-03-26 16:50:17,944 - INFO - Uploading orders to Google Drive...
+2026-03-26 16:50:17,950 - INFO - [FILE] Latest file found: C:\Download\Order.all.20251020_20251119.xlsx
+2026-03-26 16:50:18,383 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:50:18,806 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:50:19,277 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:50:19,703 - INFO - [FOLDER] Already exists: weupbook_doanhnhan | ID: 1aSjw-w1xfmU1OY9V2p0nevVIMYr3NApI
+2026-03-26 16:50:20,083 - INFO - [FOLDER] Creating new: 20251020_20251119
+2026-03-26 16:50:20,976 - INFO - [FOLDER] Created successfully: 20251020_20251119 | ID: 1hbaY3U00DzunwbOWGU9cdiAYVIUi-xqj
+2026-03-26 16:50:20,976 - INFO - Uploading file: C:\Download\Order.all.20251020_20251119.xlsx
+2026-03-26 16:50:23,077 - INFO - [SUCCESS] File uploaded successfully: orders.xlsx
+2026-03-26 16:50:23,078 - INFO - [SUCCESS] Upload completed for file: orders.xlsx
+2026-03-26 16:50:23,079 - INFO - [SUCCESS] Orders processing completed
+2026-03-26 16:50:23,080 - INFO - ==================================================
+2026-03-26 16:50:23,081 - INFO - Processing Income data...
+2026-03-26 16:50:23,082 - INFO - ==================================================
+2026-03-26 16:50:23,083 - INFO - Clicking element: Tài Chính
+2026-03-26 16:50:24,178 - INFO - Opening finance section: doanh thu
+2026-03-26 16:50:24,179 - INFO - Clicking element: Doanh Thu
+2026-03-26 16:50:27,288 - INFO - Handling password popup...
+2026-03-26 16:50:27,653 - INFO - [SUCCESS] Password entered successfully
+2026-03-26 16:50:59,772 - INFO - [SUCCESS] Finance section UI ready: doanh thu
+2026-03-26 16:50:59,773 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:51:00,904 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:51:01,956 - INFO - [WAIT] Waiting for Shopee to process income export...
+2026-03-26 16:51:01,957 - INFO - Clicking element: Hiển thị danh sách tải
+2026-03-26 16:51:02,989 - INFO - [SUCCESS] Shopee income export completed, starting file download...
+2026-03-26 16:51:02,990 - INFO - Downloading income file...
+2026-03-26 16:51:02,991 - INFO - Clicking element: Tải về
+2026-03-26 16:51:04,059 - INFO - Uploading income to Google Drive...
+2026-03-26 16:51:04,061 - INFO - [FILE] Latest file found: C:\Download\Income.đã phát hành.vn.20260316_20260322 (4).xlsx
+2026-03-26 16:51:04,476 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:51:04,967 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:51:05,542 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:51:05,989 - INFO - [FOLDER] Already exists: weupbook_doanhnhan | ID: 1aSjw-w1xfmU1OY9V2p0nevVIMYr3NApI
+2026-03-26 16:51:06,437 - INFO - [FOLDER] Already exists: vn | ID: 1ffS1lSKj762nLZbyQFm4jQ4ApYxx1x9H
+2026-03-26 16:51:06,438 - INFO - Uploading file: C:\Download\Income.đã phát hành.vn.20260316_20260322 (4).xlsx
+2026-03-26 16:51:08,896 - INFO - [SUCCESS] File uploaded successfully: incomes.xlsx
+2026-03-26 16:51:08,897 - INFO - [SUCCESS] Upload completed for file: incomes.xlsx
+2026-03-26 16:51:08,899 - INFO - [SUCCESS] Income processing completed
+2026-03-26 16:51:08,900 - INFO - ==================================================
+2026-03-26 16:51:08,901 - INFO - Processing Balance data...
+2026-03-26 16:51:08,902 - INFO - ==================================================
+2026-03-26 16:51:08,903 - INFO - Opening finance section: so du tk
+2026-03-26 16:51:08,904 - INFO - Clicking element: So Du Tk
+2026-03-26 16:51:12,006 - INFO - Handling password popup...
+2026-03-26 16:51:45,711 - INFO - [SUCCESS] Finance section UI ready: so du tk
+2026-03-26 16:51:45,712 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:51:46,839 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:51:47,899 - INFO - [WAIT] Waiting for Shopee to process balance export...
+2026-03-26 16:51:47,900 - INFO - Clicking element: Danh sách tải xuống
+2026-03-26 16:51:48,966 - INFO - [SUCCESS] Shopee balance export completed, starting file download...
+2026-03-26 16:51:48,966 - INFO - Downloading balance file...
+2026-03-26 16:51:48,967 - INFO - Clicking element: Tải về
+2026-03-26 16:51:49,997 - INFO - Uploading balance to Google Drive...
+2026-03-26 16:51:50,004 - INFO - [FILE] Latest file found: C:\Download\my_balance_transaction_report.shopee.20260302_20260304.xlsx
+2026-03-26 16:51:52,906 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:51:53,354 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:51:53,739 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:51:54,186 - INFO - [FOLDER] Already exists: weupbook_doanhnhan | ID: 1aSjw-w1xfmU1OY9V2p0nevVIMYr3NApI
+2026-03-26 16:51:54,587 - INFO - [FOLDER] Creating new: 20260302_20260304
+2026-03-26 16:51:55,433 - INFO - [FOLDER] Created successfully: 20260302_20260304 | ID: 1CjYYytl9Cd5sy9Cb4Ik24oYMlriYXGk_
+2026-03-26 16:51:55,434 - INFO - Uploading file: C:\Download\my_balance_transaction_report.shopee.20260302_20260304.xlsx
+2026-03-26 16:51:57,749 - INFO - [SUCCESS] File uploaded successfully: balance.xlsx
+2026-03-26 16:51:57,750 - INFO - [SUCCESS] Upload completed for file: balance.xlsx
+2026-03-26 16:51:57,751 - INFO - [SUCCESS] Balance processing completed
+2026-03-26 16:51:57,752 - INFO - ==================================================
+2026-03-26 16:51:57,753 - INFO - All automation tasks completed successfully!
+2026-03-26 16:51:57,754 - INFO - ==================================================
+2026-03-26 16:51:57,754 - INFO - [SUCCESS] Done with shop: weupbook_doanhnhan
+2026-03-26 16:51:58,448 - INFO - Navigating to Shopee seller dashboard...
+2026-03-26 16:52:02,967 - INFO - Clicking element: Chi tiết shop weupbook
+2026-03-26 16:52:09,413 - INFO - [SUCCESS] Already logged into Shopee
+2026-03-26 16:52:12,414 - INFO - Clicking element: Tất cả (Quản lý đơn hàng)
+2026-03-26 16:52:13,488 - INFO - Clicking element: Tab Tất cả
+2026-03-26 16:52:15,358 - INFO - Clicking element: Xuất
+2026-03-26 16:52:17,003 - INFO - [WAIT] Waiting for Shopee to process export...
+2026-03-26 16:52:17,004 - INFO - Clicking element: Nút X
+2026-03-26 16:52:18,068 - INFO - Clicking element: Lịch sử Xuất Báo cáo
+2026-03-26 16:52:19,131 - INFO - [SUCCESS] Shopee export completed, starting file download...
+2026-03-26 16:52:19,131 - INFO - Downloading orders file...
+2026-03-26 16:52:19,132 - INFO - Clicking element: Tải về
+2026-03-26 16:52:20,167 - INFO - Uploading orders to Google Drive...
+2026-03-26 16:52:20,174 - INFO - [FILE] Latest file found: C:\Download\Order.all.20260223_20260325 (6).xlsx
+2026-03-26 16:52:20,615 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:52:21,040 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:52:21,478 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:52:21,860 - INFO - [FOLDER] Creating new: weupbook
+2026-03-26 16:52:22,880 - INFO - [FOLDER] Created successfully: weupbook | ID: 1Tyh7mckIKMIqaKGM6bKZv1Sm0icp0EcD
+2026-03-26 16:52:23,273 - INFO - [FOLDER] Creating new: 20260223_20260325 (6)
+2026-03-26 16:52:24,134 - INFO - [FOLDER] Created successfully: 20260223_20260325 (6) | ID: 1o4gJ-tHccwq5SQhh_4lFE3yk3MASD57z
+2026-03-26 16:52:24,134 - INFO - Uploading file: C:\Download\Order.all.20260223_20260325 (6).xlsx
+2026-03-26 16:52:26,249 - INFO - [SUCCESS] File uploaded successfully: orders.xlsx
+2026-03-26 16:52:26,250 - INFO - [SUCCESS] Upload completed for file: orders.xlsx
+2026-03-26 16:52:26,250 - INFO - [SUCCESS] Orders processing completed
+2026-03-26 16:52:26,251 - INFO - ==================================================
+2026-03-26 16:52:26,251 - INFO - Processing Income data...
+2026-03-26 16:52:26,251 - INFO - ==================================================
+2026-03-26 16:52:26,252 - INFO - Clicking element: Tài Chính
+2026-03-26 16:52:27,290 - INFO - Opening finance section: doanh thu
+2026-03-26 16:52:27,290 - INFO - Clicking element: Doanh Thu
+2026-03-26 16:52:30,346 - INFO - Handling password popup...
+2026-03-26 16:52:30,694 - INFO - [SUCCESS] Password entered successfully
+2026-03-26 16:53:02,861 - INFO - [SUCCESS] Finance section UI ready: doanh thu
+2026-03-26 16:53:02,862 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:53:03,979 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:53:05,046 - INFO - [WAIT] Waiting for Shopee to process income export...
+2026-03-26 16:53:05,046 - INFO - Clicking element: Hiển thị danh sách tải
+2026-03-26 16:53:06,102 - INFO - [SUCCESS] Shopee income export completed, starting file download...
+2026-03-26 16:53:06,103 - INFO - Downloading income file...
+2026-03-26 16:53:06,104 - INFO - Clicking element: Tải về
+2026-03-26 16:53:07,213 - INFO - Uploading income to Google Drive...
+2026-03-26 16:53:07,215 - INFO - [FILE] Latest file found: C:\Download\Order.all.20260223_20260325 (6).xlsx
+2026-03-26 16:53:07,620 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:53:08,061 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:53:08,475 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:53:08,937 - INFO - [FOLDER] Already exists: weupbook | ID: 1Tyh7mckIKMIqaKGM6bKZv1Sm0icp0EcD
+2026-03-26 16:53:09,359 - INFO - [FOLDER] Already exists: 20260223_20260325 (6) | ID: 1o4gJ-tHccwq5SQhh_4lFE3yk3MASD57z
+2026-03-26 16:53:09,360 - INFO - Uploading file: C:\Download\Order.all.20260223_20260325 (6).xlsx
+2026-03-26 16:53:11,840 - INFO - [SUCCESS] File uploaded successfully: incomes.xlsx
+2026-03-26 16:53:11,842 - INFO - [SUCCESS] Upload completed for file: incomes.xlsx
+2026-03-26 16:53:11,842 - INFO - [SUCCESS] Income processing completed
+2026-03-26 16:53:11,843 - INFO - ==================================================
+2026-03-26 16:53:11,844 - INFO - Processing Balance data...
+2026-03-26 16:53:11,845 - INFO - ==================================================
+2026-03-26 16:53:11,845 - INFO - Opening finance section: so du tk
+2026-03-26 16:53:11,846 - INFO - Clicking element: So Du Tk
+2026-03-26 16:53:14,900 - INFO - Handling password popup...
+2026-03-26 16:53:48,561 - INFO - [SUCCESS] Finance section UI ready: so du tk
+2026-03-26 16:53:48,561 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:53:49,658 - INFO - Clicking element: Chọn Trong vòng 3 tháng trước
+2026-03-26 16:53:50,713 - INFO - [WAIT] Waiting for Shopee to process balance export...
+2026-03-26 16:53:50,714 - INFO - Clicking element: Danh sách tải xuống
+2026-03-26 16:53:51,764 - INFO - [SUCCESS] Shopee balance export completed, starting file download...
+2026-03-26 16:53:51,765 - INFO - Downloading balance file...
+2026-03-26 16:53:51,766 - INFO - Clicking element: Tải về
+2026-03-26 16:53:52,839 - INFO - Uploading balance to Google Drive...
+2026-03-26 16:53:52,846 - INFO - [FILE] Latest file found: C:\Download\my_balance_transaction_report.shopee.20260322_20260322.xlsx
+2026-03-26 16:53:53,278 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-26 16:53:53,722 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-26 16:53:54,131 - INFO - [FOLDER] Already exists: Shopee | ID: 1uUPg6fGdxG8bQp2kzKtegD1cw9qing1w
+2026-03-26 16:53:54,548 - INFO - [FOLDER] Already exists: weupbook | ID: 1Tyh7mckIKMIqaKGM6bKZv1Sm0icp0EcD
+2026-03-26 16:53:54,972 - INFO - [FOLDER] Creating new: 20260322_20260322
+2026-03-26 16:53:55,943 - INFO - [FOLDER] Created successfully: 20260322_20260322 | ID: 1vqL28g1B8jr2KAtd2WedRqh4kowMgPZj
+2026-03-26 16:53:55,944 - INFO - Uploading file: C:\Download\my_balance_transaction_report.shopee.20260322_20260322.xlsx
+2026-03-26 16:53:58,117 - INFO - [SUCCESS] File uploaded successfully: balance.xlsx
+2026-03-26 16:53:58,118 - INFO - [SUCCESS] Upload completed for file: balance.xlsx
+2026-03-26 16:53:58,118 - INFO - [SUCCESS] Balance processing completed
+2026-03-26 16:53:58,118 - INFO - ==================================================
+2026-03-26 16:53:58,118 - INFO - All automation tasks completed successfully!
+2026-03-26 16:53:58,119 - INFO - ==================================================
+2026-03-26 16:53:58,119 - INFO - [SUCCESS] Done with shop: weupbook
+2026-03-26 16:53:58,119 - INFO - ========= All Shopee shops completed ==========

@@ -1,0 +1,438 @@
+2026-03-26 15:31:35,199 - INFO - Loading Google Drive authentication...
+2026-03-26 15:31:42,348 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-26 15:32:39,105 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 15:33:17,387 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 15:35:38,893 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 15:37:29,898 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 15:38:09,492 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 15:38:34,075 - INFO - Clicking element: Áp dụng
+2026-03-26 15:39:38,473 - INFO - Clicking element: Xuất
+2026-03-26 15:42:03,402 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:42:17,482 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:42:20,087 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:42:34,685 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:42:36,839 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:43:19,632 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:43:50,920 - INFO - Clicking element: Xuất
+2026-03-26 15:44:02,424 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:44:37,399 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:44:40,869 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:44:50,013 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:45:19,303 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 15:45:37,320 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 15:45:42,148 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 15:45:43,279 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 15:45:44,362 - INFO - Clicking element: Áp dụng
+2026-03-26 15:45:45,548 - INFO - Clicking element: Xuất
+2026-03-26 15:47:22,131 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:47:40,006 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:47:52,442 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:48:04,096 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:48:16,336 - INFO - Clicking element: Chọn mẫu file
+2026-03-26 15:49:12,258 - INFO - Opening select box: Chọn mẫu file
+2026-03-26 15:49:24,025 - INFO - Opening select box: Chọn mẫu file
+2026-03-26 15:52:36,979 - INFO - Clicking element: Chọn Tùy chỉnh
+2026-03-26 15:54:08,780 - INFO - Clicking element: Danh sách mẫu đã lưu
+2026-03-26 15:59:18,612 - INFO - Clicking element: Bỏ qua đơn không có SP
+2026-03-26 16:00:55,026 - INFO - Clicking element: Hiển thị chi tiết từng dòng
+2026-03-26 16:01:46,656 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-26 16:02:23,183 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-26 16:03:10,942 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-26 16:03:40,310 - INFO - Clicking element: Chọn tất cả
+2026-03-26 16:04:11,342 - INFO - Clicking element: Tải xuống
+2026-03-26 16:05:10,575 - INFO - Clicking element: Tải xuống
+2026-03-26 16:13:31,323 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 16:13:38,066 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:13:39,232 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 16:13:40,350 - INFO - Clicking element: Áp dụng
+2026-03-26 16:13:41,523 - INFO - Clicking element: Xuất
+2026-03-26 16:13:43,987 - INFO - Clicking element: Chọn Tùy chỉnh
+2026-03-26 16:14:28,930 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 16:14:33,205 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:14:34,388 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 16:14:35,474 - INFO - Clicking element: Áp dụng
+2026-03-26 16:14:36,648 - INFO - Clicking element: Xuất
+2026-03-26 16:14:38,855 - INFO - Clicking element: Chọn Tùy chỉnh
+2026-03-26 16:16:00,388 - INFO - Clicking element: Tải xuống
+2026-03-26 16:17:32,492 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 16:17:37,077 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:17:38,232 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 16:17:39,309 - INFO - Clicking element: Áp dụng
+2026-03-26 16:17:40,488 - INFO - Clicking element: Xuất
+2026-03-26 16:17:42,904 - INFO - Clicking element: Bỏ qua đơn không có SP
+2026-03-26 16:17:43,992 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-26 16:17:45,065 - INFO - Clicking element: Chọn tất cả
+2026-03-26 16:57:53,177 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-26 16:57:58,318 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-26 16:57:59,508 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-26 16:58:00,567 - INFO - Clicking element: Áp dụng
+2026-03-26 16:58:01,779 - INFO - Clicking element: Xuất
+2026-03-26 16:58:04,229 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-26 16:58:05,282 - INFO - Clicking element: Chọn tất cả
+2026-03-27 08:28:35,453 - INFO - Loading Google Drive authentication...
+2026-03-27 08:28:35,453 - INFO - Loading Google Drive authentication...
+2026-03-27 08:28:43,431 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 08:28:43,431 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 08:28:55,640 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 08:28:55,640 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 08:29:00,216 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:29:00,216 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:29:01,352 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-27 08:29:01,352 - INFO - Clicking element: Chọn 90 ngày qua
+2026-03-27 08:29:02,415 - INFO - Clicking element: Áp dụng
+2026-03-27 08:29:02,415 - INFO - Clicking element: Áp dụng
+2026-03-27 08:29:03,673 - INFO - Clicking element: Xuất
+2026-03-27 08:29:03,673 - INFO - Clicking element: Xuất
+2026-03-27 08:29:06,130 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 08:29:06,130 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 08:29:07,235 - INFO - Clicking element: Chọn tất cả
+2026-03-27 08:29:07,235 - INFO - Clicking element: Chọn tất cả
+2026-03-27 08:35:31,405 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 08:35:31,405 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 08:35:32,681 - INFO - [CLICK] Đã chọn ngày hôm nay
+2026-03-27 08:35:32,681 - INFO - [CLICK] Đã chọn ngày hôm nay
+2026-03-27 08:35:32,711 - INFO - [FILE] Latest file found: C:\Download\orders (1).xlsx
+2026-03-27 08:35:32,711 - INFO - [FILE] Latest file found: C:\Download\orders (1).xlsx
+2026-03-27 08:35:32,714 - ERROR - [ERROR] Process failed: name 'get_or_create_folder' is not defined
+2026-03-27 08:35:32,714 - ERROR - [ERROR] Process failed: name 'get_or_create_folder' is not defined
+2026-03-27 08:37:44,767 - INFO - [FILE] Latest file found: C:\Download\orders (1).xlsx
+2026-03-27 08:37:44,767 - INFO - [FILE] Latest file found: C:\Download\orders (1).xlsx
+2026-03-27 08:37:45,738 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-27 08:37:45,738 - INFO - [FOLDER] Already exists: Weup-nvq | ID: 1_AYR9rYs1zYg2DicNnL43M-4MtLtAoeM
+2026-03-27 08:37:46,247 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-27 08:37:46,247 - INFO - [FOLDER] Already exists: Dữ liệu đối soát | ID: 15q_kDATxY-HYWvcDAgFVaOGalRE5NmZi
+2026-03-27 08:37:46,694 - INFO - [FOLDER] Already exists: POS | ID: 1fcG_CVg9XZhfTxvx81HDHQIJ6iN1OJZR
+2026-03-27 08:37:46,694 - INFO - [FOLDER] Already exists: POS | ID: 1fcG_CVg9XZhfTxvx81HDHQIJ6iN1OJZR
+2026-03-27 08:37:47,145 - INFO - [FOLDER] Creating new: Pancake
+2026-03-27 08:37:47,145 - INFO - [FOLDER] Creating new: Pancake
+2026-03-27 08:37:48,071 - INFO - [FOLDER] Created successfully: Pancake | ID: 1SJJ6ldWGJLVOhQlG55OfxpiaTpMw444b
+2026-03-27 08:37:48,071 - INFO - [FOLDER] Created successfully: Pancake | ID: 1SJJ6ldWGJLVOhQlG55OfxpiaTpMw444b
+2026-03-27 08:37:50,499 - INFO - [SUCCESS] File uploaded: orders (1).xlsx
+2026-03-27 08:37:50,499 - INFO - [SUCCESS] File uploaded: orders (1).xlsx
+2026-03-27 08:44:43,036 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 08:44:43,036 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 08:44:48,790 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:44:48,790 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 08:44:49,927 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 08:44:49,927 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 08:44:50,984 - INFO - Clicking element: Áp dụng
+2026-03-27 08:44:50,984 - INFO - Clicking element: Áp dụng
+2026-03-27 08:44:52,175 - INFO - Clicking element: Xuất
+2026-03-27 08:44:52,175 - INFO - Clicking element: Xuất
+2026-03-27 08:44:55,140 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 08:44:55,140 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 08:44:56,250 - INFO - Clicking element: Chọn tất cả
+2026-03-27 08:44:56,250 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:42:55,209 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:42:55,209 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:43:08,545 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:43:08,545 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:43:13,711 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:43:13,711 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:43:14,859 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:43:14,859 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:43:15,924 - INFO - Clicking element: Áp dụng
+2026-03-27 09:43:15,924 - INFO - Clicking element: Áp dụng
+2026-03-27 09:43:17,148 - INFO - Clicking element: Xuất
+2026-03-27 09:43:17,148 - INFO - Clicking element: Xuất
+2026-03-27 09:43:19,989 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:43:19,989 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:43:21,117 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:43:21,117 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:43:32,149 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:43:32,149 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:43:32,152 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:43:32,152 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:43:33,654 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:43:33,654 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:44:21,602 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:44:21,602 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:44:26,358 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:44:26,358 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:44:27,500 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:44:27,500 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:44:28,551 - INFO - Clicking element: Áp dụng
+2026-03-27 09:44:28,551 - INFO - Clicking element: Áp dụng
+2026-03-27 09:44:29,722 - INFO - Clicking element: Xuất
+2026-03-27 09:44:29,722 - INFO - Clicking element: Xuất
+2026-03-27 09:44:32,490 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:44:32,490 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:44:33,589 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:44:33,589 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:44:35,175 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:44:35,175 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:44:35,177 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:44:35,177 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:44:38,123 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:44:38,123 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:45:27,722 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:45:27,722 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:45:32,140 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:45:32,140 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:45:33,274 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:45:33,274 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:45:34,323 - INFO - Clicking element: Áp dụng
+2026-03-27 09:45:34,323 - INFO - Clicking element: Áp dụng
+2026-03-27 09:45:35,506 - INFO - Clicking element: Xuất
+2026-03-27 09:45:35,506 - INFO - Clicking element: Xuất
+2026-03-27 09:45:38,236 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:45:38,236 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:45:39,330 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:45:39,330 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:45:40,954 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:45:40,954 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:45:40,963 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:45:40,963 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:45:47,445 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:45:47,445 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:46:47,796 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:46:47,796 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:46:52,201 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:46:52,201 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:46:53,338 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:46:53,338 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:46:54,401 - INFO - Clicking element: Áp dụng
+2026-03-27 09:46:54,401 - INFO - Clicking element: Áp dụng
+2026-03-27 09:46:55,620 - INFO - Clicking element: Xuất
+2026-03-27 09:46:55,620 - INFO - Clicking element: Xuất
+2026-03-27 09:46:58,366 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:46:58,366 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:46:59,470 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:46:59,470 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:47:01,032 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:47:01,032 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:47:06,036 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:47:06,036 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:47:07,504 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:47:07,504 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:47:46,995 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:47:46,995 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:49:57,749 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:49:57,749 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:50:02,208 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:50:02,208 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:50:03,355 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:50:03,355 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:50:04,417 - INFO - Clicking element: Áp dụng
+2026-03-27 09:50:04,417 - INFO - Clicking element: Áp dụng
+2026-03-27 09:50:05,746 - INFO - Clicking element: Xuất
+2026-03-27 09:50:05,746 - INFO - Clicking element: Xuất
+2026-03-27 09:50:08,530 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:50:08,530 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:50:09,678 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:50:09,678 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:50:11,309 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:50:11,309 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:50:16,312 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:50:16,312 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:50:17,798 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:50:17,798 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:51:32,796 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:51:32,796 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:51:37,320 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:51:37,320 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:51:38,529 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:51:38,529 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:51:39,595 - INFO - Clicking element: Áp dụng
+2026-03-27 09:51:39,595 - INFO - Clicking element: Áp dụng
+2026-03-27 09:51:40,962 - INFO - Clicking element: Xuất
+2026-03-27 09:51:40,962 - INFO - Clicking element: Xuất
+2026-03-27 09:51:43,690 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:51:43,690 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:51:44,822 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:51:44,822 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:51:46,464 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:51:46,464 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:51:51,467 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:51:51,467 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:51:53,597 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:51:53,597 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:52:58,651 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:52:58,651 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:53:03,245 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:53:03,245 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:53:04,381 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:53:04,381 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:53:05,446 - INFO - Clicking element: Áp dụng
+2026-03-27 09:53:05,446 - INFO - Clicking element: Áp dụng
+2026-03-27 09:53:06,652 - INFO - Clicking element: Xuất
+2026-03-27 09:53:06,652 - INFO - Clicking element: Xuất
+2026-03-27 09:53:09,390 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:53:09,390 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:53:10,499 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:53:10,499 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:53:12,020 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:53:12,020 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:53:17,024 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:53:17,024 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:53:19,128 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:53:19,128 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:54:25,620 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:54:25,620 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:54:30,633 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:54:30,633 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:54:31,752 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:54:31,752 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:54:32,803 - INFO - Clicking element: Áp dụng
+2026-03-27 09:54:32,803 - INFO - Clicking element: Áp dụng
+2026-03-27 09:54:33,966 - INFO - Clicking element: Xuất
+2026-03-27 09:54:33,966 - INFO - Clicking element: Xuất
+2026-03-27 09:54:36,787 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:54:36,787 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:54:37,875 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:54:37,875 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:54:39,438 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:54:39,438 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:54:54,442 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:54:54,442 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:54:56,638 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:54:56,638 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:55:56,232 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:55:56,232 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:56:00,360 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:56:00,360 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:56:01,512 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:56:01,512 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:56:02,569 - INFO - Clicking element: Áp dụng
+2026-03-27 09:56:02,569 - INFO - Clicking element: Áp dụng
+2026-03-27 09:56:03,755 - INFO - Clicking element: Xuất
+2026-03-27 09:56:03,755 - INFO - Clicking element: Xuất
+2026-03-27 09:56:06,481 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:56:06,481 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:56:07,604 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:56:07,604 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:56:09,232 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:56:09,232 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:56:24,237 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:56:24,237 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:56:28,630 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:56:28,630 - ERROR - [ERROR] Process failed: invalid_grant: Bad Request
+2026-03-27 09:58:13,554 - INFO - Loading Google Drive authentication...
+2026-03-27 09:58:13,554 - INFO - Loading Google Drive authentication...
+2026-03-27 09:58:13,554 - INFO - Loading Google Drive authentication...
+2026-03-27 09:58:21,223 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 09:58:21,223 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 09:58:21,223 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 09:58:28,484 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:58:28,484 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:58:28,484 - INFO - Navigating to POS/pancake seller dashboard...
+2026-03-27 09:58:32,086 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:58:32,086 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:58:32,086 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 09:58:33,235 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:58:33,235 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:58:33,235 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 09:58:34,331 - INFO - Clicking element: Áp dụng
+2026-03-27 09:58:34,331 - INFO - Clicking element: Áp dụng
+2026-03-27 09:58:34,331 - INFO - Clicking element: Áp dụng
+2026-03-27 09:58:35,518 - INFO - Clicking element: Xuất
+2026-03-27 09:58:35,518 - INFO - Clicking element: Xuất
+2026-03-27 09:58:35,518 - INFO - Clicking element: Xuất
+2026-03-27 09:58:38,672 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:58:38,672 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:58:38,672 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 09:58:39,744 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:58:39,744 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:58:39,744 - INFO - Clicking element: Chọn tất cả
+2026-03-27 09:59:00,988 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:59:00,988 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 09:59:00,988 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:08:45,933 - INFO - ==== Start processing shop: AFG PH 18 - WEUP BOOKS ====
+2026-03-27 10:08:45,933 - INFO - ==== Start processing shop: AFG PH 18 - WEUP BOOKS ====
+2026-03-27 10:08:45,933 - INFO - ==== Start processing shop: AFG PH 18 - WEUP BOOKS ====
+2026-03-27 10:08:52,240 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:08:52,240 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:08:52,240 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:08:53,390 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:08:53,390 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:08:53,390 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:08:54,452 - INFO - Clicking element: Áp dụng
+2026-03-27 10:08:54,452 - INFO - Clicking element: Áp dụng
+2026-03-27 10:08:54,452 - INFO - Clicking element: Áp dụng
+2026-03-27 10:08:55,616 - INFO - Clicking element: Xuất
+2026-03-27 10:08:55,616 - INFO - Clicking element: Xuất
+2026-03-27 10:08:55,616 - INFO - Clicking element: Xuất
+2026-03-27 10:08:58,567 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:08:58,567 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:08:58,567 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:08:59,683 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:08:59,683 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:08:59,683 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:12,129 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:12,129 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:12,129 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:19,541 - INFO - ==== Finished processing shop: AFG PH 18 - WEUP BOOKS ====
+
+
+2026-03-27 10:09:19,541 - INFO - ==== Finished processing shop: AFG PH 18 - WEUP BOOKS ====
+
+
+2026-03-27 10:09:19,541 - INFO - ==== Finished processing shop: AFG PH 18 - WEUP BOOKS ====
+
+
+2026-03-27 10:09:19,549 - INFO - ==== Start processing shop: AFG MY 05 - Weup ====
+2026-03-27 10:09:19,549 - INFO - ==== Start processing shop: AFG MY 05 - Weup ====
+2026-03-27 10:09:19,549 - INFO - ==== Start processing shop: AFG MY 05 - Weup ====
+2026-03-27 10:09:23,031 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:23,031 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:23,031 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:24,180 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:24,180 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:24,180 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:25,220 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:25,220 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:25,220 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:26,428 - INFO - Clicking element: Xuất
+2026-03-27 10:09:26,428 - INFO - Clicking element: Xuất
+2026-03-27 10:09:26,428 - INFO - Clicking element: Xuất
+2026-03-27 10:09:28,802 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:28,802 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:28,802 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:29,920 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:29,920 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:29,920 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:42,398 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:42,398 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:42,398 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:09:48,503 - INFO - ==== Finished processing shop: AFG MY 05 - Weup ====
+
+
+2026-03-27 10:09:48,503 - INFO - ==== Finished processing shop: AFG MY 05 - Weup ====
+
+
+2026-03-27 10:09:48,503 - INFO - ==== Finished processing shop: AFG MY 05 - Weup ====
+
+
+2026-03-27 10:09:48,512 - INFO - ==== Start processing shop: AFG TH 07 - WEUP ====
+2026-03-27 10:09:48,512 - INFO - ==== Start processing shop: AFG TH 07 - WEUP ====
+2026-03-27 10:09:48,512 - INFO - ==== Start processing shop: AFG TH 07 - WEUP ====
+2026-03-27 10:09:52,845 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:52,845 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:52,845 - INFO - Clicking element: Chọn khoảng thời gian
+2026-03-27 10:09:53,943 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:53,943 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:53,943 - INFO - Clicking element: Chọn ngày hôm nay
+2026-03-27 10:09:54,992 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:54,992 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:54,992 - INFO - Clicking element: Áp dụng
+2026-03-27 10:09:56,129 - INFO - Clicking element: Xuất
+2026-03-27 10:09:56,129 - INFO - Clicking element: Xuất
+2026-03-27 10:09:56,129 - INFO - Clicking element: Xuất
+2026-03-27 10:09:58,517 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:58,517 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:58,517 - INFO - Clicking element: Hiển thị chi tiết từng sản phẩm
+2026-03-27 10:09:59,624 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:59,624 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:09:59,624 - INFO - Clicking element: Chọn tất cả
+2026-03-27 10:10:11,364 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:10:11,364 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:10:11,364 - INFO - Clicking element: Hiển thị thông tin SP trên 1 hàng
+2026-03-27 10:10:17,444 - INFO - ==== Finished processing shop: AFG TH 07 - WEUP ====
+
+
+2026-03-27 10:10:17,444 - INFO - ==== Finished processing shop: AFG TH 07 - WEUP ====
+
+
+2026-03-27 10:10:17,444 - INFO - ==== Finished processing shop: AFG TH 07 - WEUP ====
+
+

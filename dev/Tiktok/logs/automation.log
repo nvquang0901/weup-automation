@@ -1,0 +1,259 @@
+2026-03-27 11:15:24,495 - INFO - Loading Google Drive authentication...
+2026-03-27 11:15:31,718 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 11:15:42,083 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 11:18:14,724 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 11:23:48,255 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 11:24:37,887 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 11:25:38,897 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 11:27:07,382 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 11:30:11,315 - INFO - ✅ Clicked element: Xuất
+2026-03-27 11:31:17,379 - INFO - ✅ Clicked element: Excel
+2026-03-27 11:32:49,627 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 11:37:16,658 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 11:39:59,879 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-11_32.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 13:46:11,420 - INFO - Loading Google Drive authentication...
+2026-03-27 13:47:47,803 - INFO - Loading Google Drive authentication...
+2026-03-27 13:47:47,803 - INFO - Loading Google Drive authentication...
+2026-03-27 13:54:37,046 - INFO - Loading Google Drive authentication...
+2026-03-27 13:54:43,573 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 13:54:45,640 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 13:54:54,018 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 13:54:54,189 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 13:54:54,540 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 13:54:54,692 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 13:54:55,092 - INFO - ✅ Clicked element: Xuất
+2026-03-27 13:54:55,760 - INFO - ✅ Clicked element: Excel
+2026-03-27 13:54:56,016 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 13:55:11,061 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 13:55:11,063 - WARNING - Không tìm thấy file XLSX trong C:\Download
+2026-03-27 13:55:43,541 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_54.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 13:56:07,264 - ERROR - ❌ Failed to click 'Bộ lọc': Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.165); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6874329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff68715a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff686ebdb2d]
+	chromedriver!(No symbol) [0x7ff686ea8ca2]
+	chromedriver!(No symbol) [0x7ff686ecf416]
+	chromedriver!(No symbol) [0x7ff686f470e0]
+	chromedriver!(No symbol) [0x7ff686f63482]
+	chromedriver!(No symbol) [0x7ff686f09298]
+	chromedriver!(No symbol) [0x7ff686f0a183]
+	chromedriver!GetHandleVerifier [0x7ff68745de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff687458588+313348]
+	chromedriver!GetHandleVerifier [0x7ff687479d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff687176785+31545]
+	chromedriver!GetHandleVerifier [0x7ff68717facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff687163634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6871637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff687147e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ff882afe8d7+17]
+	ntdll!RtlUserThreadStart [0x7ff883cec48c+2c]
+
+2026-03-27 13:56:17,208 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 13:56:24,759 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 13:56:25,636 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 13:56:25,808 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 13:56:25,941 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 13:56:26,266 - INFO - ✅ Clicked element: Xuất
+2026-03-27 13:56:26,430 - INFO - ✅ Clicked element: Excel
+2026-03-27 13:56:26,539 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 13:56:41,609 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 13:56:50,164 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 13:56:53,977 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:12:04,713 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:15:03,025 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:18:40,862 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:18:46,451 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:28:29,287 - ERROR - ❌ Failed to click 'Chọn khoảng thời gian': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6874329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff68715a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff686ebdb2d]
+	chromedriver!(No symbol) [0x7ff686f16b9e]
+	chromedriver!(No symbol) [0x7ff686f16eac]
+	chromedriver!(No symbol) [0x7ff686f66fe7]
+	chromedriver!(No symbol) [0x7ff686f63b9b]
+	chromedriver!(No symbol) [0x7ff686f09298]
+	chromedriver!(No symbol) [0x7ff686f0a183]
+	chromedriver!GetHandleVerifier [0x7ff68745de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff687458588+313348]
+	chromedriver!GetHandleVerifier [0x7ff687479d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff687176785+31545]
+	chromedriver!GetHandleVerifier [0x7ff68717facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff687163634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6871637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff687147e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ff882afe8d7+17]
+	ntdll!RtlUserThreadStart [0x7ff883cec48c+2c]
+
+2026-03-27 14:28:46,677 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:29:48,361 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:30:03,834 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:30:05,401 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:30:06,560 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:30:24,313 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:30:37,675 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:31:11,120 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:31:26,185 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:31:32,634 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:31:40,960 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:31:42,201 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:32:06,506 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:32:12,418 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:32:12,527 - INFO - ✅ Clicked element: Chọn khoảng thời gian (popup)
+2026-03-27 14:35:36,579 - ERROR - ❌ Failed to click 'Ngày bắt đầu': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6874329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff68715a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff686ebdb2d]
+	chromedriver!(No symbol) [0x7ff686f16b9e]
+	chromedriver!(No symbol) [0x7ff686f16eac]
+	chromedriver!(No symbol) [0x7ff686f66fe7]
+	chromedriver!(No symbol) [0x7ff686f63b9b]
+	chromedriver!(No symbol) [0x7ff686f09298]
+	chromedriver!(No symbol) [0x7ff686f0a183]
+	chromedriver!GetHandleVerifier [0x7ff68745de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff687458588+313348]
+	chromedriver!GetHandleVerifier [0x7ff687479d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff687176785+31545]
+	chromedriver!GetHandleVerifier [0x7ff68717facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff687163634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6871637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff687147e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ff882afe8d7+17]
+	ntdll!RtlUserThreadStart [0x7ff883cec48c+2c]
+
+2026-03-27 14:37:01,225 - INFO - ✅ Clicked element: Mở date picker
+2026-03-27 14:37:32,653 - ERROR - ❌ Failed to click 'Ngày bắt đầu': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6874329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff68715a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff686ebdb2d]
+	chromedriver!(No symbol) [0x7ff686f16b9e]
+	chromedriver!(No symbol) [0x7ff686f16eac]
+	chromedriver!(No symbol) [0x7ff686f66fe7]
+	chromedriver!(No symbol) [0x7ff686f63b9b]
+	chromedriver!(No symbol) [0x7ff686f09298]
+	chromedriver!(No symbol) [0x7ff686f0a183]
+	chromedriver!GetHandleVerifier [0x7ff68745de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff687458588+313348]
+	chromedriver!GetHandleVerifier [0x7ff687479d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff687176785+31545]
+	chromedriver!GetHandleVerifier [0x7ff68717facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff687163634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6871637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff687147e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ff882afe8d7+17]
+	ntdll!RtlUserThreadStart [0x7ff883cec48c+2c]
+
+2026-03-27 14:38:06,545 - INFO - ✅ Clicked element: Mở date picker
+2026-03-27 14:38:15,469 - INFO - ✅ Clicked element: Mở date picker
+2026-03-27 14:39:51,728 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:41:16,590 - ERROR - ❌ Failed to click 'Xuất': Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6874329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff68715a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff686ebdb2d]
+	chromedriver!(No symbol) [0x7ff686f16b9e]
+	chromedriver!(No symbol) [0x7ff686f16eac]
+	chromedriver!(No symbol) [0x7ff686f66fe7]
+	chromedriver!(No symbol) [0x7ff686f63b9b]
+	chromedriver!(No symbol) [0x7ff686f09298]
+	chromedriver!(No symbol) [0x7ff686f0a183]
+	chromedriver!GetHandleVerifier [0x7ff68745de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff687458588+313348]
+	chromedriver!GetHandleVerifier [0x7ff687479d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff687176785+31545]
+	chromedriver!GetHandleVerifier [0x7ff68717facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff687163634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6871637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff687147e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ff882afe8d7+17]
+	ntdll!RtlUserThreadStart [0x7ff883cec48c+2c]
+
+2026-03-27 14:41:24,317 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:42:22,690 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:49:45,989 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:49:52,163 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:49:52,229 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:49:52,339 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:50:07,441 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:50:12,341 - INFO - ✅ Uploaded affiliate_orders_7621617069653886738.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:52:20,593 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:52:27,330 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:52:27,399 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:52:28,078 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:52:43,805 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:52:47,347 - INFO - ✅ Uploaded affiliate_orders_7621617069653886738 (1).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:53:03,781 - INFO - ✅ Uploaded affiliate_orders_7621696059349354248.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:54:35,683 - INFO - 🔥 Force clicked: Tải xuống
+2026-03-27 14:55:06,408 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 14:55:12,739 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 14:55:12,875 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:55:13,202 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 14:55:13,330 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 14:55:13,583 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:55:13,685 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:55:13,768 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 14:55:28,804 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:55:43,018 - ERROR - [ERROR] Upload failed: invalid_grant: Bad Request
+2026-03-27 14:55:59,375 - INFO - Loading Google Drive authentication...
+2026-03-27 14:55:59,375 - INFO - Loading Google Drive authentication...
+2026-03-27 14:56:05,833 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 14:56:05,833 - INFO - [SUCCESS] Google Drive authenticated and ready
+2026-03-27 14:56:10,510 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 14:56:10,510 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 14:56:16,846 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 14:56:16,846 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 14:56:17,962 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:56:17,962 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:56:19,046 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 14:56:19,046 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 14:56:20,164 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 14:56:20,164 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 14:56:21,274 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:56:21,274 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:56:22,360 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:56:22,360 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:56:23,427 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 14:56:23,427 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 14:56:40,615 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:56:40,615 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:56:50,999 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (2).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:56:50,999 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (2).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:57:30,956 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 14:57:30,956 - INFO - Navigating to TikTok seller dashboard...
+2026-03-27 14:57:37,346 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 14:57:37,346 - INFO - ✅ Clicked element: Bộ lọc
+2026-03-27 14:57:38,474 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:57:38,474 - INFO - ✅ Clicked element: Chọn khoảng thời gian
+2026-03-27 14:57:39,571 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 14:57:39,571 - INFO - ✅ Clicked element: 28 ngày qua
+2026-03-27 14:57:40,691 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 14:57:40,691 - INFO - ✅ Clicked element: Áp dụng
+2026-03-27 14:57:41,810 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:57:41,810 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:57:42,853 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:57:42,853 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:57:43,899 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 14:57:43,899 - INFO - ✅ Clicked element: Xuất file Excel
+2026-03-27 14:57:59,963 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:57:59,963 - INFO - ✅ Clicked element: Tải xuống
+2026-03-27 14:58:12,093 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (3).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:58:12,093 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (3).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:58:12,115 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:58:12,115 - INFO - Navigating to TikTok link seller dashboard...
+2026-03-27 14:58:16,796 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:58:16,796 - INFO - ✅ Clicked element: Xuất đơn hàng
+2026-03-27 14:58:18,197 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:58:18,197 - INFO - ✅ Clicked element: Excel
+2026-03-27 14:58:19,300 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:58:19,300 - INFO - ✅ Clicked element: Xuất
+2026-03-27 14:59:20,950 - INFO - 🔥 Force clicked: Tải xuống
+2026-03-27 14:59:20,950 - INFO - 🔥 Force clicked: Tải xuống
+2026-03-27 14:59:24,567 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (3).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 14:59:24,567 - INFO - ✅ Uploaded Tất cả đơn hàng-2026-03-27-13_56 (3).xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 15:00:13,678 - INFO - ✅ Uploaded affiliate_orders_7621528011108992775.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
+2026-03-27 15:00:13,678 - INFO - ✅ Uploaded affiliate_orders_7621528011108992775.xlsx to Drive at Weup-nvq/Dữ liệu đối soát/TikTok
